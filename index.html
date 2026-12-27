@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuckyVerse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="confetti"></div>
+
+    <div class="game-container" id="game">
+        <h1>🍀 LuckyVerse</h1>
+        <p class="subtitle">The Ultimate Number Challenge</p>
+
+        <div class="difficulty">⚡ MEDIUM MODE</div>
+
+        <div class="number-box">?</div>
+
+        <h2>Test Your Luck!</h2>
+        <p>Guess a number between 1 and 100</p>
+        <p class="attempt-limit">You have 7 attempts!</p>
+
+        <input type="number" id="guessInput"
+               placeholder="Enter your lucky number"
+               min="1" max="100">
+
+        <button onclick="checkGuess()">✨ Check My Luck</button>
+
+        <p id="message">🍀 Make your first guess!</p>
+
+        <div class="stats">
+            <span>Attempts: <b id="attempts">0</b>/7</span>
+            <span>Score: <b id="score">100</b></span>
+        </div>
+
+        <button class="restart" onclick="restartGame()">
+            🔄 Play Again
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
